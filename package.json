@@ -1,0 +1,16 @@
+{
+  "name": "kronos-calendar-sync",
+  "version": "1.0.0",
+  "description": "Sync UKG Dimensions (MyKronos) work schedule to Google Calendar",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "schedule": "node src/scheduler.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "googleapis": "^144.0.0",
+    "node-cron": "^3.0.3",
+    "puppeteer": "^24.2.1"
+  }
+}
